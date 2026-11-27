@@ -92,7 +92,7 @@ public final class XcoJson implements XcoFormat {
 
     /** */
     public static Xco parse( byte[] bytes ) {
-        return parse(null,bytes);
+        return parse( null, bytes );
     }
     /** */
     public static Xco parse( String rootName, byte[] bytes ) {
